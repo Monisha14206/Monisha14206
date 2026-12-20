@@ -20,19 +20,19 @@ I'm a **full stack developer** and **open source enthusiast**, currently learnin
 
 ### Languages
 
-<img src="https://skillicons.dev/icons?i=py,java,js,c,html,ts,css&theme=dark" alt="Languages" />
+<img src="https://skillicons.dev/icons?i=java,py,c,js,html,css,ts&theme=dark" alt="Languages" />
 
 ### Frontend
 
-<img src="https://skillicons.dev/icons?i=react,tailwind,bootstrap&theme=dark" alt="Frontend" />
+<img src="https://skillicons.dev/icons?i=react,bootstrap,tailwind&theme=dark" alt="Frontend" />
 
 ### Backend & Database
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,postgres&theme=dark" alt="Backend and Database" />
+<img src="https://skillicons.dev/icons?i=,mysql,nodejs,express,mongodb,postgres&theme=dark" alt="Backend and Database" />
 
 ### Tools & Platforms
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark" alt="Tools and Platforms" />
+<img src="https://skillicons.dev/icons?i=vscode,git,github,postman&theme=dark" alt="Tools and Platforms" />
 
 </div>
 
