@@ -68,4 +68,4 @@ https://monisha14206.github.io
 
 - ✉️ [monishavedulla@gmail.com](mailto:monishavedulla@gmail.com)
 - ✍️ [DEV Community](https://dev.to/)
-- 🧩 LeetCode & CodeChef: `monisha_vedulla`
+- 🧩 LeetCode : `monisha_vedulla`
