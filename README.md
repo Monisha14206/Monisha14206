@@ -60,5 +60,5 @@ I'm a **full stack developer** and **open source enthusiast**, currently learnin
 ## 📫 Reach me
 
 - ✉️ [monishavedulla@gmail.com](mailto:monishavedulla@gmail.com)
-- ✍️ [DEV Community](https://dev.to/)
+- ✍️ [DEV Community](https://dev.to/monisha14206)
 - 🧩 LeetCode : `monisha_vedulla`
