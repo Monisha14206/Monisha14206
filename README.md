@@ -33,7 +33,7 @@ I'm a **full stack developer** and **open source enthusiast**, currently learnin
 
 ### Frontend
 
-<img src="https://skillicons.dev/icons?i=react,tailwind&theme=dark" alt="Frontend" />
+<img src="https://skillicons.dev/icons?i=react,tailwind,bootstrap&theme=dark" alt="Frontend" />
 
 ### Backend & Database
 
