@@ -20,7 +20,7 @@ I'm a **full stack developer** and **open source enthusiast**, currently learnin
 
 ### Languages
 
-<img src="https://skillicons.dev/icons?i=c,java,js,ts,py,html,css&theme=dark" alt="Languages" />
+<img src="https://skillicons.dev/icons?i=py,java,js,c,html,ts,css&theme=dark" alt="Languages" />
 
 ### Frontend
 
