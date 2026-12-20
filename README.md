@@ -2,6 +2,8 @@
 
 I'm a **full stack developer** and **open source enthusiast**, currently learning **generative AI** by building apps that connect to local LLMs through Ollama.
 
+---
+
 ## 👩‍💻 About me
 
 - 🙋‍♀️ I'm **Monisha Vedulla**, a B.Tech Computer Science / IT student (2024 – present) who builds full-stack web applications from idea to working product.
@@ -10,34 +12,31 @@ I'm a **full stack developer** and **open source enthusiast**, currently learnin
 - 🌍 I contribute to open source through Hacktoberfest, 24 Pull Requests and other programs.
 - 🔭 Currently learning generative AI by building local-first apps with React, Flask/FastAPI, SQLite and Ollama.
 
-## 💻 Languages
+---
 
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![Java](https://img.shields.io/badge/Java-E76F00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+## Tech Stack
 
-## 🎨 Frontend
+<div align="center">
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8)
+### Languages
 
-## 🗄️ Backend & Database
+<img src="https://skillicons.dev/icons?i=c,java,js,ts,py,html,css&theme=dark" alt="Languages" />
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-444444?style=for-the-badge&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+### Frontend
 
-## 🛠️ Tools & Platforms
+<img src="https://skillicons.dev/icons?i=react,vite,tailwind&theme=dark" alt="Frontend" />
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/Visual_Studio_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+### Backend & Database
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres&theme=dark" alt="Backend and Database" />
+
+### Tools & Platforms
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark" alt="Tools and Platforms" />
+
+</div>
+
+---
 
 ## 🌍 Open Source
 
@@ -45,6 +44,16 @@ I'm a **full stack developer** and **open source enthusiast**, currently learnin
 - Participated in **24 Pull Requests**.
 - Taken part in many more open-source programs.
 - Learned to read unfamiliar code, follow contribution guidelines and work with review feedback.
+
+---
+
+## Portfolio
+
+Explore my projects, skills, and work:
+
+https://monisha14206.github.io
+
+---
 
 ## 📫 Reach me
 
