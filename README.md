@@ -14,15 +14,6 @@ I'm a **full stack developer** and **open source enthusiast**, currently learnin
 
 ---
 
-## 🔭 Currently working on
-
-- Improving Data Structures & Algorithms on LeetCode and CodeChef
-- Learning generative AI by building apps that connect to local LLMs through Ollama
-- Building full-stack projects with React, Node.js, Flask/FastAPI and databases
-- Contributing to open source projects and collaborative development
-
----
-
 ## Tech Stack
 
 <div align="center">
@@ -47,20 +38,22 @@ I'm a **full stack developer** and **open source enthusiast**, currently learnin
 
 ---
 
+## 🔭 Currently working on
+
+- Improving Data Structures & Algorithms on LeetCode and CodeChef
+- Learning generative AI by building apps that connect to local LLMs through Ollama
+- Building full-stack projects with React, Node.js, Flask/FastAPI and databases
+- Contributing to open source projects and collaborative development
+
+---
+
+
 ## 🌍 Open Source
 
 - Participated in **Hacktoberfest**.
 - Participated in **24 Pull Requests**.
 - Taken part in many more open-source programs.
 - Learned to read unfamiliar code, follow contribution guidelines and work with review feedback.
-
----
-
-## Portfolio
-
-Explore my projects, skills, and work:
-
-https://monisha14206.github.io
 
 ---
 
