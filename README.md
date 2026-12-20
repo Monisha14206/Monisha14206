@@ -28,7 +28,7 @@ I'm a **full stack developer** and **open source enthusiast**, currently learnin
 
 ### Backend & Database
 
-<img src="https://skillicons.dev/icons?i=,mysql,nodejs,express,mongodb,postgres&theme=dark" alt="Backend and Database" />
+<img src="https://skillicons.dev/icons?i=mysql,nodejs,express,mongodb,postgres&theme=dark" alt="Backend and Database" />
 
 ### Tools & Platforms
 
