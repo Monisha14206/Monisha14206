@@ -7,7 +7,7 @@ I'm a **full stack developer** and **open source enthusiast**, currently learnin
 ## 👩‍💻 About me
 
 - 🙋‍♀️ I'm **Monisha Vedulla**, a B.Tech Computer Science / IT student (2024 – present) who builds full-stack web applications from idea to working product.
-- 💻 I work with the MERN stack (MongoDB, Express.js, React, Node.js) and have built a full-stack government services portal covering the frontend, backend and database.
+- 💻 I work with the MERN stack (MongoDB, Express.js, React, Node.js) and have built a full-stack web applications covering the frontend, backend and database.
 - 🚀 I enjoy solving problems: I practise data structures and algorithms on LeetCode and CodeChef, and I learn best by building real projects.
 - 🌍 I contribute to open source through Hacktoberfest, 24 Pull Requests and other programs.
 - 🔭 Currently learning generative AI by building local-first apps with React, Flask/FastAPI, SQLite and Ollama.
