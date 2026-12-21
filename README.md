@@ -1,6 +1,6 @@
 # Hi, I'm Monisha 👋
 
-I'm a **full stack developer** and **open source enthusiast**, currently learning **generative AI** by building apps that connect to local LLMs through Ollama.
+I'm a **full stack developer** and **open source enthusiast**, and also I’m focusing on Cloud and AI engineering—specifically how to build, deploy, and scale real-world AI applications in production.
 
 ---
 
